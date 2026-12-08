@@ -86,5 +86,9 @@
   {
     "name": "米醋api",
     "url": "mucuapi.ai"
+  },
+  {
+    "name": "2fa",
+    "url": "2fa.fun"
   }
 ]

@@ -90,5 +90,9 @@
   {
     "name": "2fa",
     "url": "2fa.fun"
+  },
+  {
+    "name": "Github",
+    "url": "github.com"
   }
 ]
